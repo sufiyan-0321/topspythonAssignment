@@ -1,0 +1,11 @@
+Wow, this is an amazing post @john_doe!
+Absolutely love it. Keep it up, @alice123.
+This is a comment with @invalid_@name, let's see.
+Short tag @a and @ab should not be captured.
+But @abc should be captured.
+Congrats on the success @mike_sports_99!
+Pls check dm @support_team.
+@chef_mario that recipe looks delicious!
+Great picture @travel_bug.
+Amazing! @beauty_guru
+This is so cool, @tech_enthusiast!
